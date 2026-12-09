@@ -57,3 +57,5 @@
 - Some fields may contain null values.
 - Date and time values are stored in UTC format.
 - The ROI field may contain a nested object or null value.
+- Cryptocurrency records are ordered by market capitalisation in descending order.
+- Duplicate cryptocurrency records are checked using the unique `id` field.
